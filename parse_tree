@@ -1,0 +1,8 @@
+digraph {
+	rankdir=TB
+	0 [label=S]
+	1 [label=Closing]
+	0 -> 1
+	2 [label="Have a nice day"]
+	1 -> 2
+}
